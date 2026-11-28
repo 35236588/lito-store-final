@@ -3,7 +3,7 @@ import { collection, getDocs } from "firebase/firestore";
 import { db } from "../firebase/config";
 import Item from "../components/Item";
 
-const ITEMS_POR_PAGINA = 6;
+const ITEMS_POR_PAGINA = 8;
 
 function Productos() {
   const [productos, setProductos] = useState([]);
